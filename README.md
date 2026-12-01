@@ -32,3 +32,16 @@ jupyter notebook activation_functions.ipynb
 ```
 
 Run all cells to reproduce the plots and checks. Exact numerical discrepancies may vary by environment.
+
+## Recorded results visualization
+
+![Recorded experiment comparison](figures/recorded_results.svg)
+
+## Validation checks
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q
+```
+
+The tests check notebook syntax and selected numerical/model behavior without retraining on the full dataset.
